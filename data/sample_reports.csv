@@ -1,0 +1,41 @@
+id,report_date,location,category,rating,status,reporter,description
+1,2026-10-17,Main Canteen,Litter,1,Open,Ravi,Wrappers and paper scattered on the floor
+2,2026-11-18,Main Canteen,Dust/Dirt,5,Resolved,Sara,Thick dust on surfaces and floor
+3,2026-10-30,Main Canteen,Litter,2,Resolved,Sara,Dirty
+4,2026-10-19,Block A Washroom,Litter,5,In Progress,Ravi,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+5,2026-10-29,Library,Food Waste,1,Resolved,Arjun,Leftover food on tables and floor
+6,2026-11-05,Main Canteen,Washroom,3,Resolved,Asha,Washroom floor is wet and unclean
+7,2026-11-02,Library,Litter,3,Open,Asha,Wrappers and paper scattered on the floor
+8,2026-10-11,Block A Washroom,Water Leakage,4,Resolved,Sara,Water leaking and forming a puddle
+9,2026-11-08,Hostel Corridor,Other,3,Resolved,Asha,General cleaning is required here
+10,2026-11-24,Main Canteen,Dust/Dirt,3,Open,Asha,Thick dust on surfaces and floor
+11,2026-10-03,Computer Lab 2,Overflowing Bin,4,Open,Arjun,Dustbin is full and spilling over
+12,2026-10-17,Library,Other,3,Open,Ravi,General cleaning is required here
+13,2026-10-15,Hostel Corridor,Washroom,1,Resolved,Sara,Washroom floor is wet and unclean
+14,2026-10-11,Main Canteen,Overflowing Bin,4,Open,Sara,Dustbin is full and spilling over
+15,2026-11-12,Library,Dust/Dirt,1,Resolved,Asha,Thick dust on surfaces and floor
+16,2026-10-06,Block A Washroom,Washroom,1,Resolved,Sara,Washroom floor is wet and unclean
+17,2026-10-12,Main Canteen,Washroom,4,In Progress,Arjun,Washroom floor is wet and unclean
+18,2026-11-17,Main Canteen,Washroom,5,Open,Sara,Washroom floor is wet and unclean
+19,2026-10-30,Block A Washroom,Food Waste,2,Resolved,Sara,Leftover food on tables and floor
+20,2026-10-26,Hostel Corridor,Litter,1,Resolved,Ravi,Wrappers and paper scattered on the floor
+21,2026-10-07,Block A Washroom,Dust/Dirt,1,In Progress,Arjun,Thick dust on surfaces and floor
+22,2026-10-19,Block A Washroom,Water Leakage,5,Resolved,Asha,Water leaking and forming a puddle
+23,2026-10-14,Hostel Corridor,Food Waste,3,Resolved,Meena,Leftover food on tables and floor
+24,2026-10-30,Block A Washroom,Overflowing Bin,3,Resolved,Sara,Dustbin is full and spilling over
+25,2026-11-20,Hostel Corridor,Other,5,Resolved,Ravi,General cleaning is required here
+26,2026-11-03,Main Canteen,Other,5,Resolved,Sara,General cleaning is required here
+27,2026-11-06,Main Canteen,Water Leakage,3,Open,Ravi,Water leaking and forming a puddle
+28,2026-11-23,Computer Lab 2,Overflowing Bin,1,Open,Asha,Dustbin is full and spilling over
+29,2026-10-11,Parking Area,Water Leakage,5,Resolved,Ravi,Water leaking and forming a puddle
+30,2026-10-15,Sports Ground,Water Leakage,2,Open,Sara,Water leaking and forming a puddle
+31,2026-10-02,Block A Washroom,Food Waste,2,Resolved,Meena,Leftover food on tables and floor
+32,2026-11-01,Hostel Corridor,Dust/Dirt,4,In Progress,Asha,Thick dust on surfaces and floor
+33,2026-11-11,Main Canteen,Overflowing Bin,1,Resolved,Sara,Dustbin is full and spilling over
+34,2026-11-12,Main Canteen,Litter,1,Resolved,Asha,Wrappers and paper scattered on the floor
+35,2026-11-24,Library,Other,5,Open,Ravi,General cleaning is required here
+36,2026-11-09,Block A Washroom,Dust/Dirt,5,Resolved,Sara,Thick dust on surfaces and floor
+37,2026-10-21,Main Canteen,Water Leakage,4,In Progress,Ravi,Water leaking and forming a puddle
+38,2026-11-20,Hostel Corridor,Litter,3,In Progress,Arjun,Wrappers and paper scattered on the floor
+39,2026-10-28,Hostel Corridor,Other,1,Resolved,Arjun,General cleaning is required here
+40,2026-10-11,Parking Area,Washroom,1,Resolved,Ravi,Washroom floor is wet and unclean

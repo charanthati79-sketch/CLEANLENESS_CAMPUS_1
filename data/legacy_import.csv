@@ -1,0 +1,8 @@
+report_date,location,category,rating,reporter,description,status
+2026-11-20,main canteen,Food Waste,2,Kiran,Plates left on tables after lunch,Open
+2026-11-21,Library,Dust/Dirt,4,Nisha,Light dust on reading tables,Resolved
+2026-13-01,Library,Litter,3,Nisha,Invalid month test row,Open
+2026-11-21,,Litter,3,Nisha,Blank location test row,Open
+2026-11-22,Parking Area,Litter,9,Kiran,Rating out of range test row,Open
+2026-11-22,Parking Area,Noise,3,Kiran,Unknown category test row,Open
+2099-01-01,Auditorium,Litter,3,Kiran,Future date test row,Open
